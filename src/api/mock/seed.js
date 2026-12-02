@@ -1,5 +1,4 @@
-const HERO_IMAGE =
-  'https://img.recipe.site/1760051025851-40c9fc1c-47a4-4bda-8e66-dd60efef5212-20220813_122541.jpg'
+const HERO_IMAGE = '/menu/inasal.webp'
 
 function iso(daysAgo = 0, minutesAgo = 0) {
   return new Date(Date.now() - daysAgo * 86400000 - minutesAgo * 60000).toISOString()
@@ -80,8 +79,7 @@ const menu = [
       'Twelve crisp pork lumpia rolled thin, fried to a shatter, with sweet chili dip on the side.',
     price: 185,
     category: 'Starters',
-    image:
-      'https://thefoodietakesflight.com/wp-content/uploads/2020/10/Lumpiang-Shanghai.jpg',
+    image: '/menu/shanghai.webp',
     tags: ['crispy', 'pork', 'shareable'],
     available: true,
     stock: 24,
@@ -96,8 +94,7 @@ const menu = [
       'Squid rings in a light batter, dusted with calamansi salt and served with garlic aioli.',
     price: 245,
     category: 'Starters',
-    image:
-      'https://www.dinneratthezoo.com/wp-content/uploads/2019/11/fried-calamari-67.jpg',
+    image: '/menu/calamari.webp',
     tags: ['seafood', 'crispy'],
     available: true,
     stock: 15,
@@ -112,8 +109,7 @@ const menu = [
       'Annatto and lemongrass chicken thigh grilled over charcoal, with garlic rice and sinamak.',
     price: 325,
     category: 'Rice & Grills',
-    image:
-      'https://img.recipe.site/1760051025851-40c9fc1c-47a4-4bda-8e66-dd60efef5212-20220813_122541.jpg',
+    image: '/menu/inasal.webp',
     tags: ['grilled', 'chicken', 'rice'],
     available: true,
     stock: 18,
@@ -128,8 +124,7 @@ const menu = [
       'Cured beef sirloin seared hard, served with garlic rice, salted egg, and tomato relish.',
     price: 285,
     category: 'Rice & Grills',
-    image:
-      'https://panlasangpinoy.com/wp-content/uploads/2022/07/homemade-tapa-and-egg-fried-rice-recipe.jpg',
+    image: '/menu/tapa.jpg',
     tags: ['beef', 'all-day', 'garlic rice'],
     available: true,
     stock: 20,
@@ -144,8 +139,7 @@ const menu = [
       'Pork belly boiled then fried until the skin crackles, with liver sauce and pickled papaya.',
     price: 355,
     category: 'Rice & Grills',
-    image:
-      'https://assets.delish.ph/wp-content/uploads/2026/06/DELISH-FOOD-SHOOT-MAY-28-1411.webp',
+    image: '/menu/kawali.webp',
     tags: ['pork', 'crispy', 'rice'],
     available: true,
     stock: 10,
@@ -160,8 +154,7 @@ const menu = [
       'Slow-braised chicken in soy, vinegar, and bay leaf, reduced to a glossy sauce over rice.',
     price: 265,
     category: 'Rice & Grills',
-    image:
-      'https://theculturecook.com/media/recipes/417689E0-44B7-4060-B77743FCBD64F9A8.jpg',
+    image: '/menu/chicken_adobo.jpg',
     tags: ['classic', 'chicken', 'rice'],
     available: true,
     stock: 22,
@@ -176,8 +169,7 @@ const menu = [
       'Rice noodles tossed with chicken, shrimp, cabbage, and carrots — the party tray classic.',
     price: 225,
     category: 'Noodles',
-    image:
-      'https://whisperofyum.com/wp-content/uploads/2024/07/whisper-of-yum-pancit.jpg',
+    image: '/menu/pancit.webp',
     tags: ['noodles', 'shareable'],
     available: true,
     stock: 16,
@@ -192,8 +184,7 @@ const menu = [
       'Elbow pasta in a three-cheese béchamel, baked under a crisp cheddar crust.',
     price: 255,
     category: 'Noodles',
-    image:
-      'https://www.chilitochoc.com/wp-content/uploads/2025/11/creamy-baked-four-cheese-mac-and-cheese-recipe.jpg',
+    image: '/menu/mac_cheese.jpg',
     tags: ['pasta', 'cheesy', 'comfort'],
     available: true,
     stock: 12,
@@ -208,8 +199,7 @@ const menu = [
       'Shaved ice layered with beans, nata, leche flan, ube halaya, and a pour of evaporated milk.',
     price: 165,
     category: 'Desserts',
-    image:
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Jzz4xgm0roOFSMpuul7o1P3KS05cDwadCMagNhNRNW7Bv3Vsr91Ign77&s=10',
+    image: '/menu/halohalo.jpg',
     tags: ['cold', 'sweet'],
     available: true,
     stock: 14,
@@ -224,8 +214,7 @@ const menu = [
       'Steamed egg custard with a dark caramel top, cut thick and served chilled.',
     price: 145,
     category: 'Desserts',
-    image:
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYs5qtD55n9do2er-s5bhCP3Gbe2qUd0dRTc0g1R1_bclYYWnfjeuexj1f&s=10',
+    image: '/menu/flan.jpg',
     tags: ['custard', 'chilled'],
     available: false,
     stock: 0,
@@ -240,8 +229,7 @@ const menu = [
       'Fresh calamansi pressed to order, topped with soda and a lot of ice.',
     price: 95,
     category: 'Drinks',
-    image:
-      'https://www.sodarizer.com/cdn/shop/articles/20240603062259-june-209-20email-20-20kalamansi-20soda-20-1.jpg',
+    image: '/menu/calamansi.webp',
     tags: ['citrus', 'cold'],
     available: true,
     stock: 30,
@@ -256,8 +244,7 @@ const menu = [
       'Brown sugar syrup, chewy sago, and grass jelly over crushed ice. Stir before drinking.',
     price: 90,
     category: 'Drinks',
-    image:
-      'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimCit3GPB12qpfhZnT806muTaFRxR3qmntLvvo0KkWb9YI4PrJkj1eVsT8CEaW68ZwuBcoUOW6XsmtS4mP644yRUg7Pi0f63htVfFNZMHWmVVKvGdvsd5jM5eWvxH0rt25P1rZ6Sv7nAc/s1600/1033501750_1353901583.jpg',
+    image: '/menu/gulaman.jpg',
     tags: ['sweet', 'cold'],
     available: true,
     stock: 25,
